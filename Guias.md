@@ -1,8 +1,7 @@
 ### **Clonar repositorio**
 
 git clone https://github.com/yorchmx/fbcmd4j
-
-Importar a Eclipse
+### **Importar a Eclipse**
 Dar clic en File -> Import -> Existing Projects into Workspace
 Seleccionar la carpeta raíz donde se clonó el proyecto.
 Exportar .jar

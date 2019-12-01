@@ -1,6 +1,6 @@
 ### **Diagrama de Flujo**
 
-![](file:///Users/memo/OneDrive%20-%20Universidad%20TecMilenio/TECMILENIO/5%C2%BA%20CUATRIMESTRE/COMPUTACION%20EN%20JAVA/MODULO%201/Diagrama%20de%20flujo%20FBcmd4j.png)
+![Diagrama de flujo FBcmd4j](https://user-images.githubusercontent.com/58120477/69910344-aa078900-13cf-11ea-8d70-1e121224347d.png)
 
 ### **main**
 
